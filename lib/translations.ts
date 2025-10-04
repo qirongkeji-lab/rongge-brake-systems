@@ -69,6 +69,45 @@ export const translations = {
       warranty: 'Warranty',
       warrantyDesc: 'Comprehensive quality guarantee'
     },
+    stats: {
+      title: 'Trusted by Industry Leaders',
+      experience: 'Years Experience',
+      experienceValue: '15+',
+      countries: 'Countries Served',
+      countriesValue: '20+',
+      products: 'Product Models',
+      productsValue: '500+',
+      satisfaction: 'Customer Satisfaction',
+      satisfactionValue: '98%'
+    },
+    whyChoose: {
+      title: 'Why Choose Rongge',
+      subtitle: 'Your Reliable Partner for Commercial Vehicle Brake Systems',
+      manufacturing: 'Advanced Manufacturing',
+      manufacturingDesc: 'State-of-the-art production facilities with automated quality control systems ensuring consistent product excellence.',
+      global: 'Global Supply Chain',
+      globalDesc: 'Strategic logistics partnerships enabling efficient delivery across Europe with minimal lead times.',
+      expertise: 'Technical Expertise',
+      expertiseDesc: 'Experienced engineering team providing comprehensive technical support and custom solutions.',
+      compliance: 'Full Compliance',
+      complianceDesc: 'All products certified to European standards including ECE R90, meeting strictest safety requirements.'
+    },
+    testimonials: {
+      title: 'What Our Clients Say',
+      client1: 'Outstanding quality and reliability. Rongge has been our trusted supplier for brake components for over 5 years.',
+      company1: 'European Fleet Solutions',
+      role1: 'Procurement Manager',
+      client2: 'Exceptional technical support and fast delivery times. Their brake discs have significantly improved our vehicle performance.',
+      company2: 'Nordic Transport AB',
+      role2: 'Technical Director',
+      client3: 'Professional service and competitive pricing. Rongge understands the European market requirements perfectly.',
+      company3: 'German Logistics GmbH',
+      role3: 'Supply Chain Manager'
+    },
+    certifications: {
+      title: 'Certifications & Quality Standards',
+      subtitle: 'Committed to Excellence and Safety'
+    },
     footer: {
       company: 'Weifang Rongge Machinery Technology Co., Ltd.',
       address: 'Address',
@@ -146,6 +185,45 @@ export const translations = {
       supportDesc: '24/7专业协助',
       warranty: '质保服务',
       warrantyDesc: '全面质量保证'
+    },
+    stats: {
+      title: '行业领先企业的信赖之选',
+      experience: '年经验',
+      experienceValue: '15+',
+      countries: '服务国家',
+      countriesValue: '20+',
+      products: '产品型号',
+      productsValue: '500+',
+      satisfaction: '客户满意度',
+      satisfactionValue: '98%'
+    },
+    whyChoose: {
+      title: '为什么选择荣格',
+      subtitle: '您可靠的商用车制动系统合作伙伴',
+      manufacturing: '先进制造',
+      manufacturingDesc: '拥有最先进的生产设施和自动化质量控制系统,确保产品卓越品质。',
+      global: '全球供应链',
+      globalDesc: '战略物流合作伙伴关系,实现欧洲高效配送,缩短交货时间。',
+      expertise: '技术专长',
+      expertiseDesc: '经验丰富的工程团队,提供全面的技术支持和定制解决方案。',
+      compliance: '完全合规',
+      complianceDesc: '所有产品均通过欧洲标准认证,包括ECE R90,满足最严格的安全要求。'
+    },
+    testimonials: {
+      title: '客户评价',
+      client1: '卓越的质量和可靠性。荣格已经是我们超过5年的值得信赖的制动部件供应商。',
+      company1: '欧洲车队解决方案公司',
+      role1: '采购经理',
+      client2: '出色的技术支持和快速交付。他们的制动盘显著提高了我们车辆的性能。',
+      company2: '北欧运输公司',
+      role2: '技术总监',
+      client3: '专业的服务和具有竞争力的价格。荣格完美地理解欧洲市场需求。',
+      company3: '德国物流有限公司',
+      role3: '供应链经理'
+    },
+    certifications: {
+      title: '认证与质量标准',
+      subtitle: '致力于卓越与安全'
     },
     footer: {
       company: '潍坊荣格机械科技有限公司',
